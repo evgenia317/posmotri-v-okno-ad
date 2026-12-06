@@ -8,3 +8,4 @@
 
 Запуск: откройте папку проекта в VS Code и запустите index.html через Live Server.
 Страница получает видео с API https://v-content.practicum-team.ru.
+
